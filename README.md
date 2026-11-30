@@ -1,12 +1,4 @@
----
-title: DocVision AI
-emoji: 📄
-colorFrom: indigo
-colorTo: blue
-sdk: docker
-app_port: 8000
-pinned: false
----
+
 
 # DocVision AI — Intelligent Document Structure Understanding
 
