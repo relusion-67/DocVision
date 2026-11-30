@@ -6,8 +6,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import numpy as np
 
 W, H, M = 1240, 1754, 110  # A4 @150dpi
-FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+FONT = "C:/Windows/Fonts/arial.ttf"
+BOLD = "C:/Windows/Fonts/arialbd.ttf"
 WORDS = ("system model data signal energy report quality research network design process method result "
          "analysis planning review budget service market growth policy health safety traffic climate "
          "student record future measure sample output input value level region survey public sector "
